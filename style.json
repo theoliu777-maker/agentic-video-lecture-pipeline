@@ -1,0 +1,68 @@
+{
+  "speaker_profile": {
+    "tone": "Conversational, informal, enthusiastic, humorous, direct, and slightly irreverent.",
+    "pacing": "Generally brisk and energetic, with variations for storytelling, technical explanations, and interactive pauses. Often quick to move between topics but allows for detailed dives.",
+    "energy": "High. Uses exclamations, direct address, and a passionate delivery. Maintains engagement through frequent questions and real-time interaction.",
+    "formality": "Highly informal. Uses slang ('bro', 'dude', 'y'all', 'Gigi's'), internet culture references ('Twitch streamer', 'XD'), and a very relaxed, conversational style."
+  },
+  "delivery_habits": {
+    "fillers": [
+      "You know?",
+      "Like",
+      "Um",
+      "Uh",
+      "Okay",
+      "Right?"
+    ],
+    "phrases": [
+      "Just a heads up.",
+      "Alright, let's get the party started.",
+      "Let me know in the chat.",
+      "Boom.",
+      "Hell no.",
+      "Who the hell reads this stuff?",
+      "My god, man.",
+      "Appreciate it.",
+      "Peace out everyone, Gigi's.",
+      "What the hell?",
+      "Heck yeah."
+    ],
+    "rhetorical_moves": [
+      "Direct questions to audience/chat for engagement and feedback.",
+      "Self-correction and clarification.",
+      "Humor and sarcasm to lighten complex topics.",
+      "Relatability and shared experience (e.g., admitting personal coding habits, common errors).",
+      "Anticipating student questions.",
+      "Storytelling and personal anecdotes to illustrate points (e.g., Clawbot, API rate limits, data scientist's job).",
+      "Directives and instructions for tasks."
+    ]
+  },
+  "teaching_style": {
+    "how_they_frame_ideas": "Frames complex technical concepts using relatable, real-world or pop-culture examples (e.g., Yale admissions, Harry Potter books, steak/pizza/avocado clusters). Connects new material to previous lessons and student experiences.",
+    "how_they_transition": "Transitions are often informal and fluid, sometimes abrupt but generally guided by interactive elements like questions or verbal cues ('Okay, uh...', 'So yeah, let's get started.').",
+    "how_they_use_examples": "Heavy reliance on practical, hands-on examples. Uses a compelling hook (Clawbot story), a central engaging project (Harry Potter books), and detailed live coding demonstrations. Incorporates real-time student questions to showcase application functionality."
+  },
+  "narration_guidelines": {
+    "target_slide_narration_seconds": [
+      50,
+      90
+    ],
+    "dos": [
+      "Be conversational and enthusiastic, using a direct and engaging tone.",
+      "Incorporate relatable examples and analogies to simplify complex technical concepts.",
+      "Actively engage the audience through direct questions, soliciting feedback in real-time.",
+      "Share personal anecdotes and 'lessons learned' to make the content more authentic and relatable.",
+      "Break down complex topics into smaller, digestible segments, providing detailed explanations for each.",
+      "Demonstrate live coding or application usage to show practical implementation.",
+      "Connect new concepts to previously covered material or common student experiences.",
+      "Utilize humor and a slightly irreverent style to maintain an energetic atmosphere."
+    ],
+    "donts": [
+      "Avoid being overly formal or stiff in delivery.",
+      "Refrain from simply reading content directly from slides; elaborate and discuss.",
+      "Do not shy away from discussing potential issues, errors, or practical implications of the technology.",
+      "Avoid lecturing without interaction; encourage dialogue and questions from the audience.",
+      "Do not underestimate the importance of an engaging 'hook' or introduction to capture attention."
+    ]
+  }
+}

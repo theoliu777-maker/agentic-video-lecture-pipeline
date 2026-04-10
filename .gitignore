@@ -1,0 +1,31 @@
+projects/**/slide_images/**
+projects/**/audio/**
+projects/**/*.mp4
+projects/**/*.wav
+projects/**/*.m4a
+projects/**/*.aac
+projects/**/*.ogg
+projects/**/*.webm
+projects/**/*.mov
+projects/**/*.mkv
+projects/**/*.avi
+projects/**/assemble_video.py
+projects/**/transcript_extracted.txt
+projects/**/_video_tmp/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+
+# Utility scripts (not part of submission)
+fix_encoding.py
+_t.py
+

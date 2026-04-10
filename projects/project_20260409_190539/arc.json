@@ -1,0 +1,72 @@
+{
+  "phases": [
+    {
+      "name": "Introduction to Long-Form AI Generation Challenges",
+      "goal": "Introduce the concept of AI-generated long-form content, highlight the inherent difficulties of 'one-shot' generation, and set the stage for a structured solution.",
+      "slides_range": [
+        1,
+        3
+      ],
+      "beats": [
+        "Introduce the potential of AI in creative writing, using humor and pop culture (AWESOM-O) to set a relatable tone while acknowledging current limitations in quality.",
+        "Broaden the discussion to the general application of AI for generating various long, coherent text documents, and specify the focus on screenplays for this lecture.",
+        "Clearly define the primary technical challenge: the limitations of 'one-shot' AI generation for long-form content, emphasizing issues like context drift and loss of global coherence."
+      ]
+    },
+    {
+      "name": "Designing a Hierarchical Agentic Workflow for Screenplays",
+      "goal": "Explain the inherent hierarchical structure of screenplays and introduce the multi-stage, agentic framework as a solution to the 'one-shot' problem.",
+      "slides_range": [
+        4,
+        5
+      ],
+      "beats": [
+        "Deconstruct the complex structural elements of a movie screenplay, from premise to scenes, highlighting the detailed requirements an AI must capture.",
+        "Visually present the proposed hierarchical and agentic workflow ('Screenplay Flow'), illustrating how the complex task is broken down into manageable, sequential stages.",
+        "Explain how this multi-stage approach directly addresses the 'one-shot' generation challenge by maintaining context and coherence through progressive refinement."
+      ]
+    },
+    {
+      "name": "Crafting the Narrative Core: Interactive Agents",
+      "goal": "Detail the functionality of the user-interactive Premise and Arc Agents, demonstrating how they capture foundational narrative elements and high-level plot structure through structured JSON outputs.",
+      "slides_range": [
+        6,
+        11
+      ],
+      "beats": [
+        "Explain the role and interactive nature of the Premise Agent, detailing how it collaborates with the user to define the movie's core elements like logline, characters, and central conflict.",
+        "Illustrate with concrete examples how the `premise.json` output meticulously captures and structures all foundational elements, ensuring a robust and consistent starting point.",
+        "Introduce the Arc Agent as the next interactive stage, explaining how it uses the `premise.json` as context to develop the movie's multi-act story arc.",
+        "Showcase the `arc.json` output with an example, detailing how it structures acts with dramatic questions, summaries, and key 'must-hit beats' to guide the narrative progression."
+      ]
+    },
+    {
+      "name": "Building Detailed Content: Automated Agents",
+      "goal": "Explain the function of the automated Sequence and Scene Agents, illustrating how they utilize preceding structured outputs to generate granular plot points and detailed screenplay content.",
+      "slides_range": [
+        12,
+        15
+      ],
+      "beats": [
+        "Describe the automated (non-chat) Sequence Agent's role in breaking down each act into specific narrative sequences, leveraging `premise.json` and `arc.json` for global context.",
+        "Present an example of the `sequence.json` output, highlighting how it defines each sequence's goal, key locations, and exit beat to ensure smooth transitions.",
+        "Introduce the automated (non-chat) Scene Agent as the final stage, explaining how it generates detailed scenes by utilizing all previous JSON outputs for both global and local context.",
+        "Provide a concrete example of the `scenes.json` output, demonstrating how it produces full scene content including sluglines, action blocks, and character dialogue."
+      ]
+    },
+    {
+      "name": "Refinement, Versatility, and Hands-On Application",
+      "goal": "Introduce methods for enhancing generated content, demonstrate the broad applicability of the agentic framework to diverse document types, and transition to a practical coding session.",
+      "slides_range": [
+        16,
+        18
+      ],
+      "beats": [
+        "Introduce the concept of 'Enhancement Agents' and explain how they can be integrated at various stages to iteratively refine and improve the quality and creativity of intermediate outputs.",
+        "Demonstrate the versatility and generalizability of the hierarchical agentic framework by showing how it can be adapted to generate a wide array of long-form documents (e.g., books, podcasts, business plans) by simply modifying agent prompts.",
+        "Outline the practical objectives for a hands-on coding session, inviting the audience to apply and extend the concepts of agentic flows, enhancement, and generalization."
+      ]
+    }
+  ],
+  "throughline": "Overcoming the inherent challenges of 'one-shot' AI generation for complex, long-form documents through a structured, hierarchical, and agentic workflow that progressively refines content, maintains context, and is broadly generalizable."
+}
